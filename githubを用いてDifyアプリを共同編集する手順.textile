@@ -1,3 +1,4 @@
+(基本的に最新版はdevelopにしてるからpullして)
 branchを作成
 code .を開いて.ymlファイルを保存
 
